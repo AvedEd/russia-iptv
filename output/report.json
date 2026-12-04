@@ -7,55 +7,56 @@
   },
   "sources": {
     "iptv-org": {
-      "candidates": 1062
+      "candidates": 1305
     },
     "iptv-russia": {
-      "m3u_entries": 778,
-      "matched_candidates": 733,
+      "m3u_entries": 786,
+      "matched_candidates": 741,
       "unmatched_entries": 45
     },
     "iptv-org-regions": {
       "subdivisions": 83,
-      "candidates": 63,
-      "failed_playlists": 35
+      "candidates": 84,
+      "failed_playlists": 31
     }
   },
   "russian_channels": 1005,
-  "candidate_streams_before_dedup": 1858,
-  "unique_candidate_streams": 1064,
-  "duplicates_removed": 794,
-  "working_1080p_plus": 206,
+  "candidate_streams_before_dedup": 2130,
+  "unique_candidate_streams": 1307,
+  "duplicates_removed": 823,
+  "working_1080p_plus": 235,
   "channels_with_1080p_plus": 151,
   "selected_streams": 187,
   "best_streams": 151,
   "backup_streams": 36,
-  "fhd_streams": 206,
+  "fhd_streams": 235,
   "4k_streams": 0,
   "hdr_streams": 0,
   "resolution_distribution": {
     "1920": 36,
-    "1080": 170
+    "1080": 199
   },
   "video_codecs": {
-    "h264": 206
+    "h264": 235
   },
   "working_streams_by_source": {
-    "iptv-org": 206,
-    "iptv-org-region": 21,
-    "iptv-russia": 125
+    "iptv-org": 235,
+    "iptv-org-region": 20,
+    "iptv-russia": 129
   },
   "regional_working_streams": {
     "Khanty-Mansiyskiy avtonomnyy okrug": 4,
-    "Krasnodarskiy kray": 2,
-    "Primorskiy kray": 2,
     "Belgorodskaya oblast'": 1,
     "Ingushetiya, Respublika": 1,
     "Irkutskaya oblast'": 1,
     "Karachayevo-Cherkesskaya Respublika": 1,
+    "Krasnodarskiy kray": 1,
+    "Krasnoyarskiy kray": 1,
     "Moskovskaya oblast'": 1,
     "Nenetskiy avtonomnyy okrug": 1,
     "Novgorodskaya oblast'": 1,
     "Omskaya oblast'": 1,
+    "Primorskiy kray": 1,
     "Saha, Respublika": 1,
     "Samarskaya oblast'": 1,
     "Stavropol'skiy kray": 1,
@@ -70,9 +71,9 @@
       "file": "regions/ru-yev.m3u"
     },
     "ru-kda": {
-      "streams": 2,
-      "channels": 2,
-      "best_streams": 2,
+      "streams": 1,
+      "channels": 1,
+      "best_streams": 1,
       "file": "regions/ru-kda.m3u"
     },
     "ru-ngr": {
@@ -81,17 +82,17 @@
       "best_streams": 1,
       "file": "regions/ru-ngr.m3u"
     },
-    "ru-pri": {
-      "streams": 2,
-      "channels": 2,
-      "best_streams": 2,
-      "file": "regions/ru-pri.m3u"
-    },
     "ru-sam": {
       "streams": 1,
       "channels": 1,
       "best_streams": 1,
       "file": "regions/ru-sam.m3u"
+    },
+    "ru-kya": {
+      "streams": 1,
+      "channels": 1,
+      "best_streams": 1,
+      "file": "regions/ru-kya.m3u"
     },
     "ru-khm": {
       "streams": 4,
@@ -122,6 +123,12 @@
       "channels": 1,
       "best_streams": 1,
       "file": "regions/ru-kc.m3u"
+    },
+    "ru-pri": {
+      "streams": 1,
+      "channels": 1,
+      "best_streams": 1,
+      "file": "regions/ru-pri.m3u"
     },
     "ru-in": {
       "streams": 1,
@@ -162,18 +169,8 @@
   },
   "regional_playlist_errors": [
     {
-      "code": "ru-ad",
-      "name": "Adygeya, Respublika",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "code": "ru-amu",
       "name": "Amurskaya oblast'",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "code": "ru-ark",
-      "name": "Arkhangel'skaya oblast'",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -199,16 +196,6 @@
     {
       "code": "ru-iva",
       "name": "Ivanovskaya oblast'",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "code": "ru-kb",
-      "name": "Kabardino-Balkarskaya Respublika",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "code": "ru-kgd",
-      "name": "Kaliningradskaya oblast'",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -338,6 +325,12 @@
     }
   ],
   "regional_playlist_stats": {
+    "ru-ad": {
+      "name": "Adygeya, Respublika",
+      "entries": 1,
+      "matched": 1,
+      "unmatched": 0
+    },
     "ru-al": {
       "name": "Altay, Respublika",
       "entries": 1,
@@ -350,6 +343,12 @@
       "matched": 1,
       "unmatched": 1
     },
+    "ru-ark": {
+      "name": "Arkhangel'skaya oblast'",
+      "entries": 1,
+      "matched": 1,
+      "unmatched": 0
+    },
     "ru-ast": {
       "name": "Astrakhanskaya oblast'",
       "entries": 4,
@@ -358,8 +357,8 @@
     },
     "ru-ba": {
       "name": "Bashkortostan, Respublika",
-      "entries": 6,
-      "matched": 5,
+      "entries": 7,
+      "matched": 6,
       "unmatched": 1
     },
     "ru-bel": {
@@ -370,30 +369,42 @@
     },
     "ru-ce": {
       "name": "Chechenskaya Respublika",
-      "entries": 2,
-      "matched": 1,
+      "entries": 3,
+      "matched": 2,
       "unmatched": 1
     },
     "ru-che": {
       "name": "Chelyabinskaya oblast'",
-      "entries": 1,
-      "matched": 0,
+      "entries": 2,
+      "matched": 1,
       "unmatched": 1
     },
     "ru-da": {
       "name": "Dagestan, Respublika",
-      "entries": 1,
-      "matched": 1,
+      "entries": 2,
+      "matched": 2,
       "unmatched": 0
     },
     "ru-in": {
       "name": "Ingushetiya, Respublika",
-      "entries": 1,
-      "matched": 1,
+      "entries": 2,
+      "matched": 2,
       "unmatched": 0
     },
     "ru-irk": {
       "name": "Irkutskaya oblast'",
+      "entries": 1,
+      "matched": 1,
+      "unmatched": 0
+    },
+    "ru-kb": {
+      "name": "Kabardino-Balkarskaya Respublika",
+      "entries": 1,
+      "matched": 1,
+      "unmatched": 0
+    },
+    "ru-kgd": {
+      "name": "Kaliningradskaya oblast'",
       "entries": 1,
       "matched": 1,
       "unmatched": 0
@@ -406,8 +417,8 @@
     },
     "ru-kc": {
       "name": "Karachayevo-Cherkesskaya Respublika",
-      "entries": 1,
-      "matched": 1,
+      "entries": 2,
+      "matched": 2,
       "unmatched": 0
     },
     "ru-kem": {
@@ -430,8 +441,8 @@
     },
     "ru-khm": {
       "name": "Khanty-Mansiyskiy avtonomnyy okrug",
-      "entries": 5,
-      "matched": 4,
+      "entries": 6,
+      "matched": 5,
       "unmatched": 1
     },
     "ru-kos": {
@@ -442,20 +453,20 @@
     },
     "ru-kda": {
       "name": "Krasnodarskiy kray",
-      "entries": 4,
-      "matched": 4,
+      "entries": 5,
+      "matched": 5,
       "unmatched": 0
     },
     "ru-kya": {
       "name": "Krasnoyarskiy kray",
-      "entries": 6,
+      "entries": 7,
       "matched": 4,
-      "unmatched": 2
+      "unmatched": 3
     },
     "ru-kgn": {
       "name": "Kurganskaya oblast'",
-      "entries": 1,
-      "matched": 0,
+      "entries": 2,
+      "matched": 1,
       "unmatched": 1
     },
     "ru-len": {
@@ -502,8 +513,8 @@
     },
     "ru-nvs": {
       "name": "Novosibirskaya oblast'",
-      "entries": 2,
-      "matched": 0,
+      "entries": 3,
+      "matched": 1,
       "unmatched": 2
     },
     "ru-oms": {
@@ -550,8 +561,8 @@
     },
     "ru-sam": {
       "name": "Samarskaya oblast'",
-      "entries": 2,
-      "matched": 2,
+      "entries": 3,
+      "matched": 3,
       "unmatched": 0
     },
     "ru-spe": {
@@ -562,20 +573,20 @@
     },
     "ru-se": {
       "name": "Severnaya Osetiya, Respublika",
-      "entries": 1,
-      "matched": 1,
+      "entries": 2,
+      "matched": 2,
       "unmatched": 0
     },
     "ru-sta": {
       "name": "Stavropol'skiy kray",
-      "entries": 1,
-      "matched": 1,
+      "entries": 2,
+      "matched": 2,
       "unmatched": 0
     },
     "ru-sve": {
       "name": "Sverdlovskaya oblast'",
-      "entries": 2,
-      "matched": 1,
+      "entries": 3,
+      "matched": 2,
       "unmatched": 1
     },
     "ru-ta": {
@@ -592,8 +603,8 @@
     },
     "ru-tyu": {
       "name": "Tyumenskaya oblast'",
-      "entries": 1,
-      "matched": 0,
+      "entries": 2,
+      "matched": 1,
       "unmatched": 1
     },
     "ru-ty": {
@@ -604,14 +615,14 @@
     },
     "ru-vgg": {
       "name": "Volgogradskaya oblast'",
-      "entries": 1,
-      "matched": 1,
+      "entries": 2,
+      "matched": 2,
       "unmatched": 0
     },
     "ru-yan": {
       "name": "Yamalo-Nenetskiy avtonomnyy okrug",
-      "entries": 1,
-      "matched": 0,
+      "entries": 2,
+      "matched": 1,
       "unmatched": 1
     },
     "ru-yar": {
