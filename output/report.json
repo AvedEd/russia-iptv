@@ -10,8 +10,8 @@
       "candidates": 1313
     },
     "iptv-russia": {
-      "m3u_entries": 786,
-      "matched_candidates": 741,
+      "m3u_entries": 794,
+      "matched_candidates": 749,
       "unmatched_entries": 45
     },
     "iptv-org-regions": {
@@ -21,33 +21,33 @@
     }
   },
   "russian_channels": 1005,
-  "candidate_streams_before_dedup": 2138,
-  "unique_candidate_streams": 1316,
-  "duplicates_removed": 822,
-  "working_1080p_plus": 237,
-  "channels_with_1080p_plus": 152,
-  "selected_streams": 187,
-  "best_streams": 152,
-  "backup_streams": 35,
-  "fhd_streams": 237,
+  "candidate_streams_before_dedup": 2146,
+  "unique_candidate_streams": 1315,
+  "duplicates_removed": 831,
+  "working_1080p_plus": 234,
+  "channels_with_1080p_plus": 151,
+  "selected_streams": 185,
+  "best_streams": 151,
+  "backup_streams": 34,
+  "fhd_streams": 234,
   "4k_streams": 0,
   "hdr_streams": 0,
   "resolution_distribution": {
     "1920": 36,
-    "1080": 201
+    "1080": 198
   },
   "video_codecs": {
-    "h264": 237
+    "h264": 234
   },
   "working_streams_by_source": {
-    "iptv-org": 237,
-    "iptv-org-region": 19,
-    "iptv-russia": 129
+    "iptv-org": 234,
+    "iptv-org-region": 20,
+    "iptv-russia": 130
   },
   "regional_working_streams": {
     "Khanty-Mansiyskiy avtonomnyy okrug": 4,
     "Krasnodarskiy kray": 2,
-    "Belgorodskaya oblast'": 1,
+    "Chechenskaya Respublika": 1,
     "Ingushetiya, Respublika": 1,
     "Irkutskaya oblast'": 1,
     "Karachayevo-Cherkesskaya Respublika": 1,
@@ -58,6 +58,7 @@
     "Primorskiy kray": 1,
     "Saha, Respublika": 1,
     "Samarskaya oblast'": 1,
+    "Stavropol'skiy kray": 1,
     "Sverdlovskaya oblast'": 1,
     "Yevreyskaya avtonomnaya oblast'": 1
   },
@@ -98,11 +99,23 @@
       "best_streams": 1,
       "file": "regions/ru-sa.m3u"
     },
+    "ru-ce": {
+      "streams": 1,
+      "channels": 1,
+      "best_streams": 1,
+      "file": "regions/ru-ce.m3u"
+    },
     "ru-nen": {
       "streams": 1,
       "channels": 1,
       "best_streams": 1,
       "file": "regions/ru-nen.m3u"
+    },
+    "ru-sta": {
+      "streams": 1,
+      "channels": 1,
+      "best_streams": 1,
+      "file": "regions/ru-sta.m3u"
     },
     "ru-kc": {
       "streams": 1,
@@ -139,12 +152,6 @@
       "channels": 1,
       "best_streams": 1,
       "file": "regions/ru-irk.m3u"
-    },
-    "ru-bel": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-bel.m3u"
     },
     "ru-sve": {
       "streams": 1,
