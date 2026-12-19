@@ -24,25 +24,25 @@
   "candidate_streams_before_dedup": 1638,
   "unique_candidate_streams": 1059,
   "duplicates_removed": 579,
-  "working_1080p_plus": 188,
-  "channels_with_1080p_plus": 115,
-  "selected_streams": 141,
-  "best_streams": 115,
-  "backup_streams": 26,
-  "fhd_streams": 188,
+  "working_1080p_plus": 178,
+  "channels_with_1080p_plus": 109,
+  "selected_streams": 132,
+  "best_streams": 109,
+  "backup_streams": 23,
+  "fhd_streams": 178,
   "4k_streams": 0,
   "hdr_streams": 0,
   "resolution_distribution": {
     "1920": 36,
-    "1080": 152
+    "1080": 142
   },
   "video_codecs": {
-    "h264": 188
+    "h264": 178
   },
   "working_streams_by_source": {
-    "iptv-org": 188,
-    "iptv-org-region": 21,
-    "iptv-russia": 82
+    "iptv-org": 178,
+    "iptv-org-region": 20,
+    "iptv-russia": 75
   },
   "regional_working_streams": {
     "Khanty-Mansiyskiy avtonomnyy okrug": 4,
@@ -52,7 +52,6 @@
     "Irkutskaya oblast'": 1,
     "Karachayevo-Cherkesskaya Respublika": 1,
     "Krasnoyarskiy kray": 1,
-    "Moskovskaya oblast'": 1,
     "Nenetskiy avtonomnyy okrug": 1,
     "Novgorodskaya oblast'": 1,
     "Omskaya oblast'": 1,
@@ -141,12 +140,6 @@
       "channels": 1,
       "best_streams": 1,
       "file": "regions/ru-oms.m3u"
-    },
-    "ru-mos": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-mos.m3u"
     },
     "ru-irk": {
       "streams": 1,
