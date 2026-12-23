@@ -10,9 +10,9 @@
       "candidates": 992
     },
     "iptv-russia": {
-      "m3u_entries": 537,
-      "matched_candidates": 494,
-      "unmatched_entries": 43
+      "m3u_entries": 470,
+      "matched_candidates": 431,
+      "unmatched_entries": 39
     },
     "iptv-org-regions": {
       "subdivisions": 83,
@@ -21,36 +21,38 @@
     }
   },
   "russian_channels": 1056,
-  "candidate_streams_before_dedup": 1570,
-  "unique_candidate_streams": 1057,
-  "duplicates_removed": 513,
-  "working_1080p_plus": 162,
-  "channels_with_1080p_plus": 125,
-  "selected_streams": 149,
-  "best_streams": 125,
-  "backup_streams": 24,
-  "fhd_streams": 162,
+  "candidate_streams_before_dedup": 1507,
+  "unique_candidate_streams": 992,
+  "duplicates_removed": 515,
+  "working_1080p_plus": 161,
+  "channels_with_1080p_plus": 124,
+  "selected_streams": 147,
+  "best_streams": 124,
+  "backup_streams": 23,
+  "fhd_streams": 161,
   "4k_streams": 0,
   "hdr_streams": 0,
   "resolution_distribution": {
     "1920": 36,
-    "1080": 126
+    "1080": 125
   },
   "video_codecs": {
-    "h264": 162
+    "h264": 161
   },
   "working_streams_by_source": {
-    "iptv-org": 162,
-    "iptv-org-region": 17,
-    "iptv-russia": 80
+    "iptv-org": 161,
+    "iptv-org-region": 19,
+    "iptv-russia": 78
   },
   "regional_working_streams": {
     "Khanty-Mansiyskiy avtonomnyy okrug": 4,
     "Krasnodarskiy kray": 2,
     "Samarskaya oblast'": 2,
     "Belgorodskaya oblast'": 1,
+    "Ingushetiya, Respublika": 1,
     "Irkutskaya oblast'": 1,
     "Krasnoyarskiy kray": 1,
+    "Nenetskiy avtonomnyy okrug": 1,
     "Novgorodskaya oblast'": 1,
     "Primorskiy kray": 1,
     "Saha, Respublika": 1,
@@ -101,6 +103,12 @@
       "best_streams": 1,
       "file": "regions/ru-sa.m3u"
     },
+    "ru-nen": {
+      "streams": 1,
+      "channels": 1,
+      "best_streams": 1,
+      "file": "regions/ru-nen.m3u"
+    },
     "ru-sta": {
       "streams": 1,
       "channels": 1,
@@ -112,6 +120,12 @@
       "channels": 1,
       "best_streams": 1,
       "file": "regions/ru-pri.m3u"
+    },
+    "ru-in": {
+      "streams": 1,
+      "channels": 1,
+      "best_streams": 1,
+      "file": "regions/ru-in.m3u"
     },
     "ru-irk": {
       "streams": 1,
