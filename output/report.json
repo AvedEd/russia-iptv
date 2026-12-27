@@ -7,7 +7,7 @@
   },
   "sources": {
     "iptv-org": {
-      "candidates": 941
+      "candidates": 940
     },
     "iptv-russia": {
       "m3u_entries": 420,
@@ -21,28 +21,28 @@
     }
   },
   "russian_channels": 1056,
-  "candidate_streams_before_dedup": 1405,
+  "candidate_streams_before_dedup": 1404,
   "unique_candidate_streams": 941,
-  "duplicates_removed": 464,
-  "working_1080p_plus": 178,
-  "channels_with_1080p_plus": 112,
-  "selected_streams": 142,
-  "best_streams": 112,
-  "backup_streams": 30,
-  "fhd_streams": 178,
+  "duplicates_removed": 463,
+  "working_1080p_plus": 140,
+  "channels_with_1080p_plus": 102,
+  "selected_streams": 126,
+  "best_streams": 102,
+  "backup_streams": 24,
+  "fhd_streams": 140,
   "4k_streams": 0,
   "hdr_streams": 0,
   "resolution_distribution": {
     "1920": 36,
-    "1080": 142
+    "1080": 104
   },
   "video_codecs": {
-    "h264": 178
+    "h264": 140
   },
   "working_streams_by_source": {
-    "iptv-org": 178,
-    "iptv-org-region": 19,
-    "iptv-russia": 79
+    "iptv-org": 140,
+    "iptv-org-region": 18,
+    "iptv-russia": 72
   },
   "regional_working_streams": {
     "Khanty-Mansiyskiy avtonomnyy okrug": 4,
@@ -50,15 +50,14 @@
     "Belgorodskaya oblast'": 1,
     "Ingushetiya, Respublika": 1,
     "Irkutskaya oblast'": 1,
-    "Karachayevo-Cherkesskaya Respublika": 1,
     "Krasnoyarskiy kray": 1,
     "Novgorodskaya oblast'": 1,
     "Omskaya oblast'": 1,
     "Primorskiy kray": 1,
     "Saha, Respublika": 1,
     "Samarskaya oblast'": 1,
+    "Stavropol'skiy kray": 1,
     "Sverdlovskaya oblast'": 1,
-    "Volgogradskaya oblast'": 1,
     "Yevreyskaya avtonomnaya oblast'": 1
   },
   "regional_playlists": {
@@ -104,17 +103,11 @@
       "best_streams": 1,
       "file": "regions/ru-sa.m3u"
     },
-    "ru-kc": {
+    "ru-sta": {
       "streams": 1,
       "channels": 1,
       "best_streams": 1,
-      "file": "regions/ru-kc.m3u"
-    },
-    "ru-vgg": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-vgg.m3u"
+      "file": "regions/ru-sta.m3u"
     },
     "ru-pri": {
       "streams": 1,
