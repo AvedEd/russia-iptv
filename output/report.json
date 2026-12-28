@@ -10,8 +10,8 @@
       "candidates": 938
     },
     "iptv-russia": {
-      "m3u_entries": 420,
-      "matched_candidates": 322,
+      "m3u_entries": 417,
+      "matched_candidates": 319,
       "unmatched_entries": 98
     },
     "iptv-org-regions": {
@@ -21,40 +21,34 @@
     }
   },
   "russian_channels": 1056,
-  "candidate_streams_before_dedup": 1343,
-  "unique_candidate_streams": 941,
+  "candidate_streams_before_dedup": 1340,
+  "unique_candidate_streams": 938,
   "duplicates_removed": 402,
-  "working_1080p_plus": 185,
-  "channels_with_1080p_plus": 109,
-  "selected_streams": 138,
-  "best_streams": 109,
-  "backup_streams": 29,
-  "fhd_streams": 185,
+  "working_1080p_plus": 140,
+  "channels_with_1080p_plus": 105,
+  "selected_streams": 128,
+  "best_streams": 105,
+  "backup_streams": 23,
+  "fhd_streams": 140,
   "4k_streams": 0,
   "hdr_streams": 0,
   "resolution_distribution": {
     "1920": 36,
-    "1080": 149
+    "1080": 104
   },
   "video_codecs": {
-    "h264": 185
+    "h264": 140
   },
   "working_streams_by_source": {
-    "iptv-org": 185,
-    "iptv-org-region": 23,
-    "iptv-russia": 59
+    "iptv-org": 140,
+    "iptv-org-region": 16,
+    "iptv-russia": 58
   },
   "regional_working_streams": {
     "Khanty-Mansiyskiy avtonomnyy okrug": 4,
     "Krasnodarskiy kray": 2,
-    "Belgorodskaya oblast'": 1,
-    "Chechenskaya Respublika": 1,
     "Ingushetiya, Respublika": 1,
     "Irkutskaya oblast'": 1,
-    "Karachayevo-Cherkesskaya Respublika": 1,
-    "Krasnoyarskiy kray": 1,
-    "Moskovskaya oblast'": 1,
-    "Nenetskiy avtonomnyy okrug": 1,
     "Novgorodskaya oblast'": 1,
     "Omskaya oblast'": 1,
     "Primorskiy kray": 1,
@@ -62,7 +56,6 @@
     "Samarskaya oblast'": 1,
     "Stavropol'skiy kray": 1,
     "Sverdlovskaya oblast'": 1,
-    "Volgogradskaya oblast'": 1,
     "Yevreyskaya avtonomnaya oblast'": 1
   },
   "regional_playlists": {
@@ -84,18 +77,6 @@
       "best_streams": 1,
       "file": "regions/ru-ngr.m3u"
     },
-    "ru-kya": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-kya.m3u"
-    },
-    "ru-ce": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-ce.m3u"
-    },
     "ru-sam": {
       "streams": 1,
       "channels": 1,
@@ -114,23 +95,11 @@
       "best_streams": 4,
       "file": "regions/ru-khm.m3u"
     },
-    "ru-kc": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-kc.m3u"
-    },
     "ru-sa": {
       "streams": 1,
       "channels": 1,
       "best_streams": 1,
       "file": "regions/ru-sa.m3u"
-    },
-    "ru-vgg": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-vgg.m3u"
     },
     "ru-pri": {
       "streams": 1,
@@ -144,29 +113,11 @@
       "best_streams": 1,
       "file": "regions/ru-in.m3u"
     },
-    "ru-nen": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-nen.m3u"
-    },
     "ru-oms": {
       "streams": 1,
       "channels": 1,
       "best_streams": 1,
       "file": "regions/ru-oms.m3u"
-    },
-    "ru-mos": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-mos.m3u"
-    },
-    "ru-bel": {
-      "streams": 1,
-      "channels": 1,
-      "best_streams": 1,
-      "file": "regions/ru-bel.m3u"
     },
     "ru-irk": {
       "streams": 1,
